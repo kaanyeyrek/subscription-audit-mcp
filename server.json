@@ -1,0 +1,53 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kaanyeyrek/subscription-audit-mcp",
+  "title": "Subscription Audit",
+  "description": "Finds drift in IAP and subscriptions between App Store Connect, a .storekit file and RevenueCat",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/kaanyeyrek/subscription-audit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/kaanyeyrek/subscription-audit-mcp#readme",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/kaanyeyrek/subscription-audit-mcp/releases/download/0.1.0/subscription-audit-mcp-0.1.0.mcpb",
+      "version": "0.1.0",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ASC_KEY_ID",
+          "description": "App Store Connect team API key ID. Needed only for the App Store Connect source.",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ASC_ISSUER_ID",
+          "description": "App Store Connect issuer ID of that key.",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ASC_KEY_PATH",
+          "description": "Path to the AuthKey_XXXXXXXXXX.p8 file of that key.",
+          "format": "filepath",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "REVENUECAT_API_KEY",
+          "description": "RevenueCat API v2 secret key with read access. Needed only for the RevenueCat source.",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

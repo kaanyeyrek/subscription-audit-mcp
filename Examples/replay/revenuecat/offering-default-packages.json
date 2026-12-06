@@ -1,0 +1,119 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "package",
+      "id": "pkge1a",
+      "lookup_key": "$rc_monthly",
+      "display_name": "Monthly",
+      "position": 1,
+      "created_at": 1735689600000,
+      "products": {
+        "object": "list",
+        "items": [
+          {
+            "product": {
+              "object": "product",
+              "id": "prod1a",
+              "store_identifier": "com.example.fernly.pro.monthly",
+              "type": "subscription",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app1a2b3c4",
+              "display_name": "Pro Monthly",
+              "subscription": {
+                "duration": "P1M",
+                "grace_period_duration": null,
+                "trial_duration": null
+              }
+            },
+            "eligibility_criteria": "all"
+          },
+          {
+            "product": {
+              "object": "product",
+              "id": "prod2a",
+              "store_identifier": "fernly_pro:monthly",
+              "type": "subscription",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app5e6f7g8",
+              "display_name": "Pro Monthly (Play)",
+              "subscription": {
+                "duration": "P1M",
+                "grace_period_duration": null,
+                "trial_duration": null
+              }
+            },
+            "eligibility_criteria": "all"
+          }
+        ],
+        "next_page": null,
+        "url": "/v2/projects/proj1a2b3c4d/packages/pkge1a/products"
+      }
+    },
+    {
+      "object": "package",
+      "id": "pkge1b",
+      "lookup_key": "$rc_annual",
+      "display_name": "Yearly",
+      "position": 2,
+      "created_at": 1735689600000,
+      "products": {
+        "object": "list",
+        "items": [
+          {
+            "product": {
+              "object": "product",
+              "id": "prod1b",
+              "store_identifier": "com.example.fernly.pro.yearly",
+              "type": "subscription",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app1a2b3c4",
+              "display_name": "Pro Yearly",
+              "subscription": {
+                "duration": "P1Y",
+                "grace_period_duration": null,
+                "trial_duration": "P1W"
+              }
+            },
+            "eligibility_criteria": "all"
+          }
+        ],
+        "next_page": null,
+        "url": "/v2/projects/proj1a2b3c4d/packages/pkge1b/products"
+      }
+    },
+    {
+      "object": "package",
+      "id": "pkge1c",
+      "lookup_key": "$rc_lifetime",
+      "display_name": "Lifetime",
+      "position": 3,
+      "created_at": 1735689600000,
+      "products": {
+        "object": "list",
+        "items": [
+          {
+            "product": {
+              "object": "product",
+              "id": "prod1d",
+              "store_identifier": "com.example.fernly.lifetime",
+              "type": "non_consumable",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app1a2b3c4",
+              "display_name": "Lifetime"
+            },
+            "eligibility_criteria": "all"
+          }
+        ],
+        "next_page": null,
+        "url": "/v2/projects/proj1a2b3c4d/packages/pkge1c/products"
+      }
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/offerings/ofrng1a2b/packages?limit=100&expand=items.product"
+}

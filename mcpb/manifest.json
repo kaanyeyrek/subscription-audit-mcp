@@ -1,0 +1,100 @@
+{
+  "manifest_version": "0.3",
+  "name": "subscription-audit-mcp",
+  "display_name": "Subscription Audit",
+  "version": "0.1.0",
+  "description": "Finds drift in in-app purchases and subscriptions between App Store Connect, an Xcode .storekit file and RevenueCat.",
+  "long_description": "Compares in-app purchases and subscriptions in App Store Connect, the StoreKit configuration file you test with in Xcode, and RevenueCat, and reports every difference with a severity, the value from each source side by side, and a fix: product IDs missing in a source, products that unlock no entitlement, offering packages that point to a missing product, type, period, introductory offer, free trial and price differences, missing localizations, states that block sale and duplicate reference names. App Store Connect and RevenueCat are only sent GET requests. The one write is local: preview_storekit_fix returns a diff and a token, and apply_storekit_fix writes exactly that diff to the .storekit file. Every key is optional; give the ones for the sources you use.",
+  "author": {
+    "name": "Kaan Yeyrek",
+    "url": "https://github.com/kaanyeyrek"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaanyeyrek/subscription-audit-mcp"
+  },
+  "homepage": "https://github.com/kaanyeyrek/subscription-audit-mcp",
+  "documentation": "https://github.com/kaanyeyrek/subscription-audit-mcp#readme",
+  "support": "https://github.com/kaanyeyrek/subscription-audit-mcp/issues",
+  "license": "MIT",
+  "keywords": [
+    "in-app-purchase",
+    "subscriptions",
+    "storekit",
+    "app-store-connect",
+    "revenuecat",
+    "ios"
+  ],
+  "server": {
+    "type": "binary",
+    "entry_point": "server/subscription-audit-mcp",
+    "mcp_config": {
+      "command": "${__dirname}/server/subscription-audit-mcp",
+      "args": [],
+      "env": {
+        "ASC_KEY_ID": "${user_config.asc_key_id}",
+        "ASC_ISSUER_ID": "${user_config.asc_issuer_id}",
+        "ASC_KEY_PATH": "${user_config.asc_key_path}",
+        "REVENUECAT_API_KEY": "${user_config.revenuecat_api_key}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "audit",
+      "description": "Compares App Store Connect, a .storekit file and RevenueCat and returns findings with the value from each source and a fix."
+    },
+    {
+      "name": "list_products",
+      "description": "Lists the products of one source as the tool reads them."
+    },
+    {
+      "name": "explain_finding",
+      "description": "Explains why a finding code matters and how to fix it."
+    },
+    {
+      "name": "preview_storekit_fix",
+      "description": "Shows the unified diff that would make the .storekit file match App Store Connect, with a token. Writes nothing."
+    },
+    {
+      "name": "apply_storekit_fix",
+      "description": "Writes a previewed change to the local .storekit file, with the token from the preview."
+    }
+  ],
+  "user_config": {
+    "asc_key_id": {
+      "type": "string",
+      "title": "App Store Connect key ID",
+      "description": "Key ID of a team API key, from Users and Access, Integrations, App Store Connect API. Leave empty when you do not use App Store Connect.",
+      "required": false,
+      "default": ""
+    },
+    "asc_issuer_id": {
+      "type": "string",
+      "title": "App Store Connect issuer ID",
+      "description": "Issuer ID shown above the team keys.",
+      "required": false,
+      "default": ""
+    },
+    "asc_key_path": {
+      "type": "file",
+      "title": "App Store Connect key file",
+      "description": "The AuthKey_XXXXXXXXXX.p8 file of that key. Only the path is passed to the server, which reads the file when it signs a token and never prints it.",
+      "required": false,
+      "default": ""
+    },
+    "revenuecat_api_key": {
+      "type": "string",
+      "title": "RevenueCat API key",
+      "description": "A RevenueCat API v2 secret key with read access to the project configuration. Leave empty when you do not use RevenueCat.",
+      "sensitive": true,
+      "required": false,
+      "default": ""
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ]
+  }
+}

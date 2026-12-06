@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "type": "subscriptionGroupLocalizations",
+      "id": "8a1f0001",
+      "attributes": {
+        "name": "Fernly Pro",
+        "customAppName": null,
+        "locale": "en-US",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionGroupLocalizations/8a1f0001"
+      }
+    },
+    {
+      "type": "subscriptionGroupLocalizations",
+      "id": "8a1f0002",
+      "attributes": {
+        "name": "Fernly Pro",
+        "customAppName": null,
+        "locale": "de-DE",
+        "state": "PREPARE_FOR_SUBMISSION"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionGroupLocalizations/8a1f0002"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptionGroups/21000001/subscriptionGroupLocalizations?limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  }
+}

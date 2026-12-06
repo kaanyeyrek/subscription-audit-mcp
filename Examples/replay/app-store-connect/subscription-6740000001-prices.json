@@ -1,0 +1,99 @@
+{
+  "data": [
+    {
+      "type": "subscriptionPrices",
+      "id": "price-6740000001-pp-usa-4.99",
+      "attributes": {
+        "startDate": null,
+        "preserved": false
+      },
+      "relationships": {
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        },
+        "subscriptionPricePoint": {
+          "data": {
+            "type": "subscriptionPricePoints",
+            "id": "pp-usa-4.99"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPrices/price-6740000001-pp-usa-4.99"
+      }
+    },
+    {
+      "type": "subscriptionPrices",
+      "id": "price-6740000001-pp-usa-5.99",
+      "attributes": {
+        "startDate": "2099-01-01",
+        "preserved": false
+      },
+      "relationships": {
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        },
+        "subscriptionPricePoint": {
+          "data": {
+            "type": "subscriptionPricePoints",
+            "id": "pp-usa-5.99"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPrices/price-6740000001-pp-usa-5.99"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000001/prices?filter%5Bterritory%5D=USA&include=subscriptionPricePoint,territory&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  },
+  "included": [
+    {
+      "type": "subscriptionPricePoints",
+      "id": "pp-usa-4.99",
+      "attributes": {
+        "customerPrice": "4.99",
+        "proceeds": "4.24",
+        "proceedsYear2": "4.24"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPricePoints/pp-usa-4.99"
+      }
+    },
+    {
+      "type": "subscriptionPricePoints",
+      "id": "pp-usa-5.99",
+      "attributes": {
+        "customerPrice": "5.99",
+        "proceeds": "5.09",
+        "proceedsYear2": "5.09"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPricePoints/pp-usa-5.99"
+      }
+    },
+    {
+      "type": "territories",
+      "id": "USA",
+      "attributes": {
+        "currency": "USD"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+      }
+    }
+  ]
+}

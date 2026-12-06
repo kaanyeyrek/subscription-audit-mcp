@@ -1,0 +1,62 @@
+{
+  "data": [
+    {
+      "type": "subscriptionPrices",
+      "id": "price-6740000002-pp-usa-39.99",
+      "attributes": {
+        "startDate": null,
+        "preserved": false
+      },
+      "relationships": {
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        },
+        "subscriptionPricePoint": {
+          "data": {
+            "type": "subscriptionPricePoints",
+            "id": "pp-usa-39.99"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPrices/price-6740000002-pp-usa-39.99"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000002/prices?filter%5Bterritory%5D=USA&include=subscriptionPricePoint,territory&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  },
+  "included": [
+    {
+      "type": "subscriptionPricePoints",
+      "id": "pp-usa-39.99",
+      "attributes": {
+        "customerPrice": "39.99",
+        "proceeds": "33.99",
+        "proceedsYear2": "33.99"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionPricePoints/pp-usa-39.99"
+      }
+    },
+    {
+      "type": "territories",
+      "id": "USA",
+      "attributes": {
+        "currency": "USD"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+      }
+    }
+  ]
+}

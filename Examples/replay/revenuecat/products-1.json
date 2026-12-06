@@ -1,0 +1,52 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "product",
+      "id": "prod1a",
+      "store_identifier": "com.example.fernly.pro.monthly",
+      "type": "subscription",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Pro Monthly",
+      "subscription": {
+        "duration": "P1M",
+        "grace_period_duration": null,
+        "trial_duration": null
+      }
+    },
+    {
+      "object": "product",
+      "id": "prod1b",
+      "store_identifier": "com.example.fernly.pro.yearly",
+      "type": "subscription",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Pro Yearly",
+      "subscription": {
+        "duration": "P1Y",
+        "grace_period_duration": null,
+        "trial_duration": "P1W"
+      }
+    },
+    {
+      "object": "product",
+      "id": "prod1c",
+      "store_identifier": "com.example.fernly.pro.quarterly",
+      "type": "subscription",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Pro Quarterly",
+      "subscription": {
+        "duration": "P6M",
+        "grace_period_duration": null,
+        "trial_duration": null
+      }
+    }
+  ],
+  "next_page": "/v2/projects/proj1a2b3c4d/products?limit=100&starting_after=prod1c",
+  "url": "/v2/projects/proj1a2b3c4d/products?limit=100"
+}

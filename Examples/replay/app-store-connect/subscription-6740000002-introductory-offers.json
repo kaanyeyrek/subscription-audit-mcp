@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "type": "subscriptionIntroductoryOffers",
+      "id": "offer-6740000002-usa",
+      "attributes": {
+        "startDate": null,
+        "endDate": null,
+        "duration": "ONE_WEEK",
+        "offerMode": "FREE_TRIAL",
+        "numberOfPeriods": 1
+      },
+      "relationships": {
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionIntroductoryOffers/offer-6740000002-usa"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000002/introductoryOffers?filter%5Bterritory%5D=USA&include=subscriptionPricePoint,territory&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  },
+  "included": [
+    {
+      "type": "territories",
+      "id": "USA",
+      "attributes": {
+        "currency": "USD"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+      }
+    }
+  ]
+}

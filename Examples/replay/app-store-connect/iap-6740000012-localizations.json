@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "type": "inAppPurchaseLocalizations",
+      "id": "6740000012-0",
+      "attributes": {
+        "name": "Small Tip",
+        "locale": "en-US",
+        "description": "Say thanks with a small tip.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchaseLocalizations/6740000012-0"
+      }
+    },
+    {
+      "type": "inAppPurchaseLocalizations",
+      "id": "6740000012-1",
+      "attributes": {
+        "name": "Kleines Trinkgeld",
+        "locale": "de-DE",
+        "description": "Sag danke mit einem kleinen Trinkgeld.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchaseLocalizations/6740000012-1"
+      }
+    },
+    {
+      "type": "inAppPurchaseLocalizations",
+      "id": "6740000012-2",
+      "attributes": {
+        "name": "Küçük Bahşiş",
+        "locale": "tr",
+        "description": "Küçük bir bahşişle teşekkür et.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchaseLocalizations/6740000012-2"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v2/inAppPurchases/6740000012/inAppPurchaseLocalizations?limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 3,
+      "limit": 200
+    }
+  }
+}

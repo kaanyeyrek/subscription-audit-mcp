@@ -1,0 +1,99 @@
+{
+  "data": [
+    {
+      "type": "inAppPurchasePrices",
+      "id": "iap-price-6740000012-iap-usa-0.49",
+      "attributes": {
+        "startDate": "2024-01-01",
+        "endDate": "2025-01-01",
+        "manual": true
+      },
+      "relationships": {
+        "inAppPurchasePricePoint": {
+          "data": {
+            "type": "inAppPurchasePricePoints",
+            "id": "iap-usa-0.49"
+          }
+        },
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePrices/iap-price-6740000012-iap-usa-0.49"
+      }
+    },
+    {
+      "type": "inAppPurchasePrices",
+      "id": "iap-price-6740000012-iap-usa-0.99",
+      "attributes": {
+        "startDate": "2025-01-01",
+        "endDate": null,
+        "manual": true
+      },
+      "relationships": {
+        "inAppPurchasePricePoint": {
+          "data": {
+            "type": "inAppPurchasePricePoints",
+            "id": "iap-usa-0.99"
+          }
+        },
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePrices/iap-price-6740000012-iap-usa-0.99"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePriceSchedules/6740000012/manualPrices?filter%5Bterritory%5D=USA&include=inAppPurchasePricePoint,territory&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  },
+  "included": [
+    {
+      "type": "inAppPurchasePricePoints",
+      "id": "iap-usa-0.49",
+      "attributes": {
+        "customerPrice": "0.49",
+        "proceeds": "0.42"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePricePoints/iap-usa-0.49"
+      }
+    },
+    {
+      "type": "inAppPurchasePricePoints",
+      "id": "iap-usa-0.99",
+      "attributes": {
+        "customerPrice": "0.99",
+        "proceeds": "0.84"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePricePoints/iap-usa-0.99"
+      }
+    },
+    {
+      "type": "territories",
+      "id": "USA",
+      "attributes": {
+        "currency": "USD"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "product",
+      "id": "prod1d",
+      "store_identifier": "com.example.fernly.lifetime",
+      "type": "non_consumable",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Lifetime"
+    },
+    {
+      "object": "product",
+      "id": "prod1e",
+      "store_identifier": "com.example.fernly.pro.monthly.2023",
+      "type": "subscription",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Pro Monthly 2023",
+      "subscription": {
+        "duration": "P1M",
+        "grace_period_duration": null,
+        "trial_duration": null
+      }
+    },
+    {
+      "object": "product",
+      "id": "prod2a",
+      "store_identifier": "fernly_pro:monthly",
+      "type": "subscription",
+      "state": "active",
+      "created_at": 1735689600000,
+      "app_id": "app5e6f7g8",
+      "display_name": "Pro Monthly (Play)",
+      "subscription": {
+        "duration": "P1M",
+        "grace_period_duration": null,
+        "trial_duration": null
+      }
+    },
+    {
+      "object": "product",
+      "id": "prod1f",
+      "store_identifier": "com.example.fernly.legacy",
+      "type": "non_consumable",
+      "state": "inactive",
+      "created_at": 1735689600000,
+      "app_id": "app1a2b3c4",
+      "display_name": "Legacy"
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/products?limit=100&starting_after=prod1c"
+}

@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "type": "subscriptionLocalizations",
+      "id": "6740000001-0",
+      "attributes": {
+        "name": "Fernly Pro",
+        "locale": "en-US",
+        "description": "Every Pro feature, billed monthly.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionLocalizations/6740000001-0"
+      }
+    },
+    {
+      "type": "subscriptionLocalizations",
+      "id": "6740000001-1",
+      "attributes": {
+        "name": "Fernly Pro",
+        "locale": "de-DE",
+        "description": "Alle Pro-Funktionen, monatlich abgerechnet.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionLocalizations/6740000001-1"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000001/subscriptionLocalizations?limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  }
+}

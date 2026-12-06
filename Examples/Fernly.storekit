@@ -1,0 +1,150 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : "https:\/\/fernly.example.com\/privacy"
+      }
+    ]
+  },
+  "identifier" : "5F3A9C21",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "79.99",
+      "familyShareable" : true,
+      "internalID" : "6740000011",
+      "localizations" : [
+        {
+          "description" : "All Pro features, one payment.",
+          "displayName" : "Fernly Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.example.fernly.lifetime",
+      "referenceName" : "Lifetime",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6740000012",
+      "localizations" : [
+        {
+          "description" : "Say thanks with a small tip.",
+          "displayName" : "Small Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.example.fernly.tip.small",
+      "referenceName" : "Small Tip",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storeKitErrors" : [],
+    "_storefront" : "USA",
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "A1B2C3D4",
+      "localizations" : [
+        {
+          "displayName" : "Fernly Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Fernly Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : true,
+          "groupNumber" : 2,
+          "internalID" : "6740000001",
+          "introductoryOffer" : {
+            "internalID" : "B7E2D901",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "Every Pro feature, billed monthly.",
+              "displayName" : "Fernly Pro",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Alle Pro-Funktionen, monatlich abgerechnet.",
+              "displayName" : "Fernly Pro",
+              "locale" : "de_DE"
+            }
+          ],
+          "productID" : "com.example.fernly.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "34.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "6740000002",
+          "introductoryOffer" : {
+            "internalID" : "C4A81F02",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P2W"
+          },
+          "localizations" : [
+            {
+              "description" : "Every Pro feature, billed yearly.",
+              "displayName" : "Fernly Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.example.fernly.pro.yearly",
+          "recurringSubscriptionPeriod" : "P6M",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : true,
+          "groupNumber" : 3,
+          "internalID" : "6740000004",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Every Pro feature, billed weekly.",
+              "displayName" : "Fernly Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.example.fernly.pro.weekly",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "type": "inAppPurchases",
+      "id": "6740000011",
+      "attributes": {
+        "name": "Lifetime",
+        "productId": "com.example.fernly.lifetime",
+        "inAppPurchaseType": "NON_CONSUMABLE",
+        "state": "APPROVED",
+        "reviewNote": null,
+        "familySharable": true,
+        "contentHosting": false
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchases/6740000011"
+      }
+    },
+    {
+      "type": "inAppPurchases",
+      "id": "6740000012",
+      "attributes": {
+        "name": "Small Tip",
+        "productId": "com.example.fernly.tip.small",
+        "inAppPurchaseType": "CONSUMABLE",
+        "state": "DEVELOPER_ACTION_NEEDED",
+        "reviewNote": null,
+        "familySharable": false,
+        "contentHosting": false
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchases/6740000012"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/apps/1234567890/inAppPurchasesV2?limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  }
+}

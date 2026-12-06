@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "type": "subscriptions",
+      "id": "6740000003",
+      "attributes": {
+        "name": "Pro Quarterly",
+        "productId": "com.example.fernly.pro.quarterly",
+        "familySharable": false,
+        "state": "MISSING_METADATA",
+        "subscriptionPeriod": "THREE_MONTHS",
+        "reviewNote": null,
+        "groupLevel": 3
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000003"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptionGroups/21000001/subscriptions?cursor=Mg&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  }
+}

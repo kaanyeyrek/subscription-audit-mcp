@@ -1,0 +1,32 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "app",
+      "id": "app1a2b3c4",
+      "name": "Fernly (iOS)",
+      "created_at": 1735689600000,
+      "type": "app_store",
+      "project_id": "proj1a2b3c4d",
+      "custom_url_scheme": "",
+      "app_store": {
+        "bundle_id": "com.example.fernly",
+        "app_store_connect_api_key_configured": true,
+        "subscription_key_configured": true
+      }
+    },
+    {
+      "object": "app",
+      "id": "app5e6f7g8",
+      "name": "Fernly (Android)",
+      "created_at": 1735689600000,
+      "type": "play_store",
+      "project_id": "proj1a2b3c4d",
+      "play_store": {
+        "package_name": "com.example.fernly"
+      }
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/apps?limit=100"
+}

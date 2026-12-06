@@ -1,0 +1,13 @@
+{
+  "data": {
+    "type": "inAppPurchasePriceSchedules",
+    "id": "6740000012",
+    "attributes": {},
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePriceSchedules/6740000012"
+    }
+  },
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v2/inAppPurchases/6740000012/iapPriceSchedule"
+  }
+}

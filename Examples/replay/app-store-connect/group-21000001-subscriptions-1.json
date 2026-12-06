@@ -1,0 +1,46 @@
+{
+  "data": [
+    {
+      "type": "subscriptions",
+      "id": "6740000001",
+      "attributes": {
+        "name": "Pro Monthly",
+        "productId": "com.example.fernly.pro.monthly",
+        "familySharable": true,
+        "state": "APPROVED",
+        "subscriptionPeriod": "ONE_MONTH",
+        "reviewNote": null,
+        "groupLevel": 2
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000001"
+      }
+    },
+    {
+      "type": "subscriptions",
+      "id": "6740000002",
+      "attributes": {
+        "name": "Pro Yearly",
+        "productId": "com.example.fernly.pro.yearly",
+        "familySharable": true,
+        "state": "APPROVED",
+        "subscriptionPeriod": "ONE_YEAR",
+        "reviewNote": null,
+        "groupLevel": 1
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000002"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptionGroups/21000001/subscriptions?limit=200",
+    "next": "https://api.appstoreconnect.apple.com/v1/subscriptionGroups/21000001/subscriptions?cursor=Mg&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 2,
+      "limit": 200
+    }
+  }
+}

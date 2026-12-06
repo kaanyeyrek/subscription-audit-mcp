@@ -1,0 +1,73 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "package",
+      "id": "pkge2a",
+      "lookup_key": "$rc_monthly",
+      "display_name": "Monthly",
+      "position": 1,
+      "created_at": 1735689600000,
+      "products": {
+        "object": "list",
+        "items": [
+          {
+            "product": {
+              "object": "product",
+              "id": "prod1e",
+              "store_identifier": "com.example.fernly.pro.monthly.2023",
+              "type": "subscription",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app1a2b3c4",
+              "display_name": "Pro Monthly 2023",
+              "subscription": {
+                "duration": "P1M",
+                "grace_period_duration": null,
+                "trial_duration": null
+              }
+            },
+            "eligibility_criteria": "all"
+          }
+        ],
+        "next_page": null,
+        "url": "/v2/projects/proj1a2b3c4d/packages/pkge2a/products"
+      }
+    },
+    {
+      "object": "package",
+      "id": "pkge2b",
+      "lookup_key": "$rc_six_month",
+      "display_name": "Six months",
+      "position": 2,
+      "created_at": 1735689600000,
+      "products": {
+        "object": "list",
+        "items": [
+          {
+            "product": {
+              "object": "product",
+              "id": "prod2a",
+              "store_identifier": "fernly_pro:monthly",
+              "type": "subscription",
+              "state": "active",
+              "created_at": 1735689600000,
+              "app_id": "app5e6f7g8",
+              "display_name": "Pro Monthly (Play)",
+              "subscription": {
+                "duration": "P1M",
+                "grace_period_duration": null,
+                "trial_duration": null
+              }
+            },
+            "eligibility_criteria": "all"
+          }
+        ],
+        "next_page": null,
+        "url": "/v2/projects/proj1a2b3c4d/packages/pkge2b/products"
+      }
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/offerings/ofrng3c4d/packages?limit=100&expand=items.product"
+}

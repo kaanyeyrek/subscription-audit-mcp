@@ -1,0 +1,57 @@
+{
+  "name": "subscription-audit",
+  "displayName": "Subscription Audit",
+  "version": "0.1.0",
+  "description": "Finds drift in in-app purchases and subscriptions between App Store Connect, the Xcode .storekit file and RevenueCat: missing products, products without an entitlement, broken offering packages, type, period, trial, introductory offer, price and localization differences, and states that block sale. Remote access is read-only; the one write is a previewed fix to the local .storekit file. Runs as a local MCP server built from source.",
+  "author": {
+    "name": "Kaan Yeyrek",
+    "url": "https://github.com/kaanyeyrek"
+  },
+  "homepage": "https://github.com/kaanyeyrek/subscription-audit-mcp#readme",
+  "repository": "https://github.com/kaanyeyrek/subscription-audit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "in-app-purchase",
+    "subscriptions",
+    "storekit",
+    "app-store-connect",
+    "revenuecat",
+    "ios",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "api.appstoreconnect.apple.com",
+      "api.revenuecat.com"
+    ]
+  },
+  "userConfig": {
+    "asc_key_id": {
+      "type": "string",
+      "title": "App Store Connect key ID",
+      "description": "Key ID of a team API key, from Users and Access, Integrations, App Store Connect API. Leave empty when you do not use App Store Connect, or when ASC_KEY_ID is set in the environment Claude Code starts from."
+    },
+    "asc_issuer_id": {
+      "type": "string",
+      "title": "App Store Connect issuer ID",
+      "description": "Issuer ID shown above the team keys. Leave empty to use ASC_ISSUER_ID from the environment."
+    },
+    "asc_key_path": {
+      "type": "file",
+      "title": "App Store Connect key file",
+      "description": "The AuthKey_XXXXXXXXXX.p8 file of that key, kept outside your repositories. Only the path is saved; the server reads the file when it signs a token and never prints it. Leave empty to use ASC_KEY_PATH from the environment."
+    },
+    "revenuecat_api_key": {
+      "type": "string",
+      "title": "RevenueCat API key",
+      "description": "A RevenueCat API v2 secret key with read access to the project configuration. Saved in the system's secure credential store, not in settings. Leave empty when you do not use RevenueCat, or to use REVENUECAT_API_KEY from the environment.",
+      "sensitive": true
+    },
+    "sample_data": {
+      "type": "boolean",
+      "title": "Use the sample data",
+      "description": "Answer every request from the made-up Fernly responses in the plugin's Examples/replay folder instead of App Store Connect and RevenueCat, so the tools can be tried without keys. Turn it off for your own apps.",
+      "default": false
+    }
+  }
+}

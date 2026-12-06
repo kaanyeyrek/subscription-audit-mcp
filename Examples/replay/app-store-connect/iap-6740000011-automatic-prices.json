@@ -1,0 +1,62 @@
+{
+  "data": [
+    {
+      "type": "inAppPurchasePrices",
+      "id": "iap-price-6740000011-iap-usa-79.99",
+      "attributes": {
+        "startDate": null,
+        "endDate": null,
+        "manual": false
+      },
+      "relationships": {
+        "inAppPurchasePricePoint": {
+          "data": {
+            "type": "inAppPurchasePricePoints",
+            "id": "iap-usa-79.99"
+          }
+        },
+        "territory": {
+          "data": {
+            "type": "territories",
+            "id": "USA"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePrices/iap-price-6740000011-iap-usa-79.99"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePriceSchedules/6740000011/automaticPrices?filter%5Bterritory%5D=USA&include=inAppPurchasePricePoint,territory&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  },
+  "included": [
+    {
+      "type": "inAppPurchasePricePoints",
+      "id": "iap-usa-79.99",
+      "attributes": {
+        "customerPrice": "79.99",
+        "proceeds": "67.99"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/inAppPurchasePricePoints/iap-usa-79.99"
+      }
+    },
+    {
+      "type": "territories",
+      "id": "USA",
+      "attributes": {
+        "currency": "USD"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "offering",
+      "id": "ofrng1a2b",
+      "lookup_key": "default",
+      "display_name": "Default",
+      "is_current": true,
+      "state": "active",
+      "created_at": 1735689600000,
+      "project_id": "proj1a2b3c4d",
+      "paywall_id": null,
+      "metadata": {}
+    },
+    {
+      "object": "offering",
+      "id": "ofrng3c4d",
+      "lookup_key": "winback",
+      "display_name": "Win-back",
+      "is_current": false,
+      "state": "active",
+      "created_at": 1735689600000,
+      "project_id": "proj1a2b3c4d",
+      "paywall_id": null,
+      "metadata": {}
+    },
+    {
+      "object": "offering",
+      "id": "ofrng5e6f",
+      "lookup_key": "spring_2025",
+      "display_name": "Spring 2025",
+      "is_current": false,
+      "state": "inactive",
+      "created_at": 1735689600000,
+      "project_id": "proj1a2b3c4d",
+      "paywall_id": null,
+      "metadata": {}
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/offerings?limit=100"
+}

@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: swift test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Toolchain
+        run: swift --version
+      - name: Build
+        run: swift build
+      - name: Test
+        run: swift test
+
+  release:
+    name: Release build and offline demo
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        run: swift build -c release
+      - name: Run the demo without keys
+        run: |
+          .build/release/subscription-audit --version
+          .build/release/subscription-audit-mcp --version
+          .build/release/subscription-audit audit --app-id 1234567890 --storekit Examples/Fernly.storekit --revenuecat-project proj1a2b3c4d --replay Examples/replay --min-severity error || test $? -eq 1
+      - name: MCP bundle
+        run: |
+          scripts/build-mcpb.sh
+          unzip -l dist/subscription-audit-mcp-*.mcpb
+          (printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}'; sleep 2) \
+            | dist/subscription-audit-mcp/server/subscription-audit-mcp | grep -q '"protocolVersion":"2025-11-25"'

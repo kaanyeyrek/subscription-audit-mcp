@@ -1,0 +1,26 @@
+{
+  "data": [
+    {
+      "type": "subscriptionLocalizations",
+      "id": "6740000003-0",
+      "attributes": {
+        "name": "Fernly Pro",
+        "locale": "en-US",
+        "description": "Every Pro feature, billed every three months.",
+        "state": "APPROVED"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/subscriptionLocalizations/6740000003-0"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/subscriptions/6740000003/subscriptionLocalizations?limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  }
+}

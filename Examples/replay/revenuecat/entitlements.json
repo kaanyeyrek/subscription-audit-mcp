@@ -1,0 +1,25 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "entitlement",
+      "project_id": "proj1a2b3c4d",
+      "id": "entl1a2b3c",
+      "lookup_key": "pro",
+      "display_name": "Pro",
+      "state": "active",
+      "created_at": 1735689600000
+    },
+    {
+      "object": "entitlement",
+      "project_id": "proj1a2b3c4d",
+      "id": "entl9z8y7x",
+      "lookup_key": "beta",
+      "display_name": "Beta",
+      "state": "inactive",
+      "created_at": 1735689600000
+    }
+  ],
+  "next_page": null,
+  "url": "/v2/projects/proj1a2b3c4d/entitlements?limit=100"
+}

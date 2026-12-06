@@ -1,0 +1,24 @@
+{
+  "name": "subscription-audit-mcp",
+  "description": "Subscription configuration audit for Claude Code: a local MCP server and a skill.",
+  "owner": {
+    "name": "Kaan Yeyrek",
+    "url": "https://github.com/kaanyeyrek"
+  },
+  "plugins": [
+    {
+      "name": "subscription-audit",
+      "source": "./",
+      "description": "Finds drift in in-app purchases and subscriptions between App Store Connect, the Xcode .storekit file and RevenueCat, explains each finding, and fixes the .storekit file after you see the diff. Remote access is read-only.",
+      "category": "development",
+      "tags": [
+        "in-app-purchase",
+        "subscriptions",
+        "storekit",
+        "revenuecat",
+        "ios",
+        "mcp"
+      ]
+    }
+  ]
+}
