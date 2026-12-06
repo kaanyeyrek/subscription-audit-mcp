@@ -14,7 +14,7 @@
       "registryType": "mcpb",
       "identifier": "https://github.com/kaanyeyrek/subscription-audit-mcp/releases/download/0.1.0/subscription-audit-mcp-0.1.0.mcpb",
       "version": "0.1.0",
-      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "fileSha256": "a9915ab3565c73578f512bb0c8dc440a47398f3a34aeab010d74e72dd3c7298d",
       "transport": {
         "type": "stdio"
       },
