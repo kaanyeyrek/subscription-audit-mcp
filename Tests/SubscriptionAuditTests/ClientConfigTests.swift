@@ -357,6 +357,27 @@ enum ClientConfig {
         #expect(result.errors.isEmpty, "\(result.errors)")
     }
 
+    @Test func launcherRebuildsWhenASourceIsNewerThanItsBuild() throws {
+        let data = FileManager.default.temporaryDirectory.appendingPathComponent("subscription-audit-launcher-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: data) }
+        let release = data.appendingPathComponent("build/release")
+        let tools = data.appendingPathComponent("bin")
+        try FileManager.default.createDirectory(at: release, withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: tools, withIntermediateDirectories: true)
+        for tool in ["dirname", "find", "head", "tail", "mkdir"] {
+            try FileManager.default.createSymbolicLink(at: tools.appendingPathComponent(tool), withDestinationURL: URL(fileURLWithPath: "/usr/bin/\(tool)"))
+        }
+        try FileManager.default.createSymbolicLink(at: release.appendingPathComponent("subscription-audit-mcp"), withDestinationURL: Paths.executable("subscription-audit-mcp"))
+        let stamp = data.appendingPathComponent("build/subscription-audit-mcp.source")
+        try Data((ClientConfig.root + "\n").utf8).write(to: stamp)
+        try FileManager.default.setAttributes([.modificationDate: Date(timeIntervalSince1970: 946_684_800)], ofItemAtPath: stamp.path)
+
+        let result = try runProcess(URL(fileURLWithPath: "/bin/sh"), [ClientConfig.launcher, "--version"], environment: ["CLAUDE_PLUGIN_DATA": data.path, "PATH": tools.path + ":/bin"])
+        #expect(result.status == 1)
+        #expect(result.output.isEmpty)
+        #expect(result.errors.contains("building the server needs Swift 6.1 or later"), "\(result.errors)")
+    }
+
     @Test func skillNamesOnlyToolsArgumentsCodesAndOptionsThatExist() throws {
         let server = try MCPServerProcess()
         _ = try server.initialize()

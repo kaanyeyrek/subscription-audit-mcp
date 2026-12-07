@@ -77,11 +77,11 @@ Claude Code asks for the keys when the plugin is enabled. `/plugin configure sub
 
 An option left empty falls back to the variable of the same name in the environment Claude Code was started from, so keys you already export in your shell keep working; an option you fill in wins. `scripts/start-server.sh` does this mapping, and the tests check it. Run `/mcp` and reconnect the server after changing an option.
 
-The first start builds the server, which takes a few minutes. Claude Code waits 30 seconds for a server, so in that first session `/mcp` shows it as failed while the build goes on in the background. When it is done, select the server in `/mcp` and choose Reconnect, or start the session with `MCP_TIMEOUT=600000 claude` to wait for it. The build is kept in the plugin's data folder and reused until the plugin is updated. To use a server you built yourself instead, set `SUBSCRIPTION_AUDIT_MCP_BIN` to its path before starting Claude Code.
+The first start builds the server, which takes a few minutes. Claude Code waits 30 seconds for a server, so in that first session `/mcp` shows it as failed while the build goes on in the background. When it is done, select the server in `/mcp` and choose Reconnect, or start the session with `MCP_TIMEOUT=600000 claude` to wait for it. The build is kept in the plugin's data folder and reused until the plugin is updated or a file in `Sources`, `Package.swift` or `Package.resolved` is newer than the build, as when you work on a clone with `claude --plugin-dir .`. To use a server you built yourself instead, set `SUBSCRIPTION_AUDIT_MCP_BIN` to its path before starting Claude Code.
 
 ### MCP bundle for Claude Desktop
 
-Download `subscription-audit-mcp-0.1.0.mcpb` from the [release](https://github.com/kaanyeyrek/subscription-audit-mcp/releases/tag/0.1.0) and open it. Claude Desktop shows the four key fields, all optional, and masks the RevenueCat key. The bundle holds one universal binary for Apple silicon and Intel; it is signed ad hoc and not notarized.
+Download `subscription-audit-mcp-0.1.0.mcpb` from the [release](https://github.com/kaanyeyrek/subscription-audit-mcp/releases/tag/0.1.0) and open it with Claude Desktop. The manifest declares the four key fields as optional settings and marks the RevenueCat key as sensitive, so Claude Desktop should ask for them and mask that key; the bundle has not been opened in Claude Desktop yet, so this is what the manifest asks for, not what was seen. The bundle holds one universal binary for Apple silicon and Intel; it is signed ad hoc and not notarized.
 
 ### From source
 
@@ -152,7 +152,7 @@ In `~/Library/Application Support/Claude/claude_desktop_config.json`:
 }
 ```
 
-Claude Desktop does not read the variables exported in your shell, so the values go in the file, as plain text. For App Store Connect that is only the key's path and IDs; the key stays in the `.p8` file. The RevenueCat key itself is stored there, which is one more reason to give it read access only. The [MCP bundle](#mcp-bundle-for-claude-desktop) keeps it masked instead.
+Claude Desktop does not read the variables exported in your shell, so the values go in the file, as plain text. For App Store Connect that is only the key's path and IDs; the key stays in the `.p8` file. The RevenueCat key itself is stored there, which is one more reason to give it read access only. The [MCP bundle](#mcp-bundle-for-claude-desktop) marks it as sensitive in its manifest instead.
 
 ### Codex CLI
 
@@ -634,7 +634,7 @@ The files that package the server for clients:
 | File | What it is |
 | --- | --- |
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | the Claude Code plugin and the marketplace that lists it, with the key options |
-| `.mcp.json`, `scripts/start-server.sh` | how the plugin starts the server: maps the options to the key variables, builds on first start, then reuses the build |
+| `.mcp.json`, `scripts/start-server.sh` | how the plugin starts the server: maps the options to the key variables, builds on first start, then reuses the build until a source file changes |
 | `skills/subscription-audit/SKILL.md` | the skill the plugin adds |
 | `mcpb/manifest.json`, `scripts/build-mcpb.sh` | the Claude Desktop bundle; the script builds it for both architectures and prints its SHA-256 |
 | `server.json` | the entry for the official MCP Registry |

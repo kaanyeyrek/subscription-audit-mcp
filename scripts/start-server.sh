@@ -23,7 +23,8 @@ binary="$scratch/release/subscription-audit-mcp"
 stamp="$scratch/subscription-audit-mcp.source"
 log="$scratch/subscription-audit-mcp-build.log"
 
-if [ -x "$binary" ] && [ "$(cat "$stamp" 2>/dev/null || true)" = "$root" ]; then
+if [ -x "$binary" ] && [ "$(cat "$stamp" 2>/dev/null || true)" = "$root" ] \
+    && [ -z "$(find "$root/Package.swift" "$root/Package.resolved" "$root/Sources" -newer "$stamp" -print 2>/dev/null | head -n 1)" ]; then
     exec "$binary" "$@"
 fi
 
